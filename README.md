@@ -134,3 +134,7 @@ common/magisk/restore-vendor.zip
 ## 状态
 
 这是一个通用 SAR 双系统启动的实验项目。使用前应先检查脚本中的设备代号、分区名称、镜像格式和 SELinux 策略是否与目标设备一致；非 SPRD 平台尤其需要先评估或调整 SELinux 注入规则。
+
+## 另一个问题
+
+这README大部分是AI写的，出毛病别笑我哈，等我有时间就检查一下，上课去了 byebye 兄弟们
