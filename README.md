@@ -56,9 +56,11 @@ DATA_IMG_SIZE=64G
 
 `DEVICE_CODENAME` 必须与设备上的 `/vendor/etc/fstab.<设备代号>` 文件名一致。`DATA_IMG_SIZE` 只在 `data.img` 不存在时用于创建镜像，请根据可用存储空间设置。
 
-同时检查 `magisk/config.sh` 中的 `DEVICE_CODENAME`，确保它与上面的配置一致。
+同时检查 `magisk/config.sh` 中的 `DEVICE_CODENAME`，确保它与上面的配置一致。  
 
-目录下的switch_root是由AI写的，是arm64 elf程序，如果你是arm32可以把switch_root替换为switch_root_files里的busybox
+目录下的switch_root是由AI写的，是arm64 elf程序，如果你是arm32可以把switch_root替换为switch_root_files里的busybox  
+
+理论上你还需要解密data，否则recovery可能无法在init挂载它，至少目前本项目没有处理加密的data
 
 ## 修补 Recovery
 
