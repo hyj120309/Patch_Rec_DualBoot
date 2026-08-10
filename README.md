@@ -109,11 +109,7 @@ common/magisk/restore-vendor.zip
 
 ## 日志与故障排查
 
-启动日志写入 recovery 根目录：
-
-```text
-/dualboot_log
-```
+启动日志写入 kmsg,使用dmesg查看即可
 
 重点检查以下内容：
 
